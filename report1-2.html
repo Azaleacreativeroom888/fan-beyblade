@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>爆転シュートベイブレード2002 感想 — BEYLOG</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --red:    #E5001A;
+      --navy:   #0B0E2D;
+      --gold:   #F5C400;
+      --white:  #F2EFE6;
+      --card:   #121533;
+      --muted:  rgba(242,239,230,0.4);
+      --border: rgba(245,196,0,0.18);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--navy);
+      color: var(--white);
+      font-family: 'Noto Sans JP', sans-serif;
+      min-height: 100vh;
+    }
+
+    .bg-beys { position: fixed; inset: 0; pointer-events: none; z-index: 0; overflow: hidden; }
+    .bg-bey   { position: absolute; border-radius: 50%; opacity: 0.04; animation: spin linear infinite; }
+    .bg-bey:nth-child(1) { width: 500px; height: 500px; top: -100px; right: -80px; border: 24px solid var(--red);  animation-duration: 18s; }
+    .bg-bey:nth-child(2) { width: 320px; height: 320px; bottom: 5%; left: -80px;  border: 16px solid var(--gold); animation-duration: 12s; animation-direction: reverse; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+
+    header {
+      position: relative; z-index: 10;
+      padding: 20px 30px 14px;
+      border-bottom: 1px solid var(--border);
+      display: flex; flex-direction: column; align-items: center;
+    }
+    .logo { font-family: 'Bebas Neue', sans-serif; font-size: 36px; letter-spacing: 5px; color: var(--white); text-shadow: 2px 2px 0 var(--red); text-decoration: none; }
+    nav { display: flex; gap: 24px; margin-top: 10px; }
+    nav a { color: var(--muted); text-decoration: none; font-size: 12px; letter-spacing: 2px; text-transform: uppercase; transition: color 0.2s; }
+    nav a:hover, nav a.active { color: var(--gold); }
+
+    .page-title { position: relative; z-index: 5; text-align: center; padding: 40px 20px 28px; }
+    .page-title h1 { font-family: 'Black Han Sans', 'Noto Sans JP', sans-serif; font-size: 26px; font-weight: 700; letter-spacing: 3px; line-height: 1.4; }
+    .page-title p  { font-size: 12px; letter-spacing: 3px; color: var(--muted); margin-top: 8px; }
+
+    .container { position: relative; z-index: 5; max-width: 640px; margin: 0 auto; padding: 0 24px 80px; }
+
+    .ep {
+      display: grid;
+      grid-template-columns: 64px 1fr;
+      gap: 0 16px;
+      padding: 16px 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .ep:first-child { border-top: 1px solid var(--border); }
+
+    .ep-no {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 28px;
+      line-height: 1;
+      color: var(--gold);
+      padding-top: 2px;
+    }
+    .ep-no span { display: block; font-size: 11px; letter-spacing: 3px; color: var(--red); margin-bottom: 2px; }
+
+    .ep-title { font-size: 15px; font-weight: 700; color: var(--white); margin-bottom: 6px; }
+    .ep-note  { font-size: 13px; line-height: 1.9; color: rgba(242,239,230,0.8); }
+    .ep-note.empty { color: rgba(242,239,230,0.22); }
+
+    .back { display: inline-block; margin-top: 28px; font-size: 12px; letter-spacing: 2px; color: var(--muted); text-decoration: none; transition: color 0.2s; }
+    .back:hover { color: var(--gold); }
+
+    footer {
+      position: relative; z-index: 5;
+      text-align: center;
+      padding: 24px;
+      border-top: 1px solid var(--border);
+      font-size: 11px;
+      color: rgba(242,239,230,0.25);
+      letter-spacing: 2px;
+    }
+  </style>
+</head>
+<body>
+
+<div class="bg-beys" aria-hidden="true">
+  <div class="bg-bey"></div>
+  <div class="bg-bey"></div>
+</div>
+
+<header>
+  <a href="index.html" class="logo">BEYLOG</a>
+  <nav>
+    <a href="index.html">HOME</a>
+    <a href="blog.html">BLOG</a>
+    <a href="gallery.html" class="active">GALLERY</a>
+    <a href="about.html">ABOUT</a>
+  </nav>
+</header>
+
+<div class="page-title">
+  <h1>爆転シュートベイブレード2002</h1>
+  <p>全51話の感想</p>
+</div>
+
+<div class="container">
+
+  <!-- 感想を書くときは class="ep-note empty" を class="ep-note" に変えて、中の文を書き換える -->
+    <div class="ep">
+      <div class="ep-no"><span>EP</span>01</div>
+      <div class="ep-body">
+        <div class="ep-title">新たなる敵</div>
+        <div class="ep-note empty">感想をここに書く</div>
+      </div>
+    </div>
+    <div class="ep">
+      <div class="ep-no"><span>EP</span>02</div>
+      <div class="ep-body">
+        <div class="ep-title">謎のブレーダーハンター達</div>
+        <div class="ep-note empty">感想をここに書く</div>
+      </div>
+    </div>
+    <div class="ep">
+      <div class="ep-no"><span>EP</span>03</div>
+      <div class="ep-body">
+        <div class="ep-title">見えない聖獣</div>
+        <div class="ep-note empty">感想をここに書く</div>
+      </div>
+    </div>
+    <div class="ep">
+      <div class="ep-no"><span>EP</span>04</div>
+      <div class="ep-body">
+        <div class="ep-title">恐るべきIQブレーダー</div>
+        <div class="ep-note empty">感想をここに書く</div>
+      </div>
+    </div>
+    <div class="ep">
+      <div class="ep-no"><span>EP</span>05</div>
+      <div class="ep-body">
+        <div class="ep-title">よみがえる、カイ</div>
+        <div class="ep-note empty">感想をここに書く</div>
+      </div>
+    </div>
+    <div class="ep">
+      <div class="ep-no"><span>EP</span>06</div>
+      <div class="ep-body">
+        <div class="ep-title">脅威のマグトラム</div>
+        <div class="ep-note empty">感想をここに書く</div>
+      </div>
+    </div>
+    <div class="ep">
+      <div class="ep-no"><span>EP</span>07</div>
+      <div class="ep-body">
+        <div class="ep-title">仕組まれた挑戦</div>
+        <div class="ep-note empty">感想をここに書く</div>
+      </div>
+    </div>
+    <div class="ep">
+      <div class="ep-no"><span>EP</span>08</div>
+      <div class="ep-body">
+        <div class="ep-title">復活！BBAチーム</div>
+        <div class="ep-note empty">感想をここに書く</div>
+      </div>
+    </div>
+    <div class="ep">
+      <div class="ep-no"><span>EP</span>09</div>
+      <div class="ep-body">
+        <div class="ep-title">密林のバトルスタジアム</div>
+        <div class="ep-note empty">感想をここに書く</div>
+      </div>
+    </div>
+    <div class="ep">
+      <div class="ep-no"><span>EP</span>10</div>
+      <div class="ep-body">
+        <div class="ep-title">暗闇の激</div>
+        <div class="ep-note empty">感想をここに書く</div>
+      </div>
+    </div>
+    <div class="ep">
+      <div class="ep-no"><span>EP</span>11</div>
+      <div class="ep-body">
+        <div class="ep-title">孤島の大決戦</div>
+        <div class="ep-note empty">感想をここに書く</div>
+      </div>
+    </div>
+    <div class="ep">
+      <div class="ep-no"><span>EP</span>12</div>
+      <div class="ep-body">
+        <div class="ep-title">吠えろ！ドランザー</div>
+        <div class="ep-note empty">感想をここに書く</div>
+      </div>
+    </div>
+    <div class="ep">
+      <div class="ep-no"><span>EP</span>13</div>
+      <div class="ep-body">
+        <div class="ep-title">掟やぶりのベイバトル</div>
+        <div class="ep-note empty">感想をここに書く</div>
+      </div>
+    </div>
+    <div class="ep">
+      <div class="ep-no"><span>EP</span>14</div>
+      <div class="ep-body">
+        <div class="ep-title">作られた聖獣</div>
+        <div class="ep-note empty">感想をここに書く</div>
+      </div>
+    </div>
+    <div class="ep">
+      <div class="ep-no"><span>EP</span>15</div>
+      <div class="ep-body">
+        <div class="ep-title">聖獣を見てみたい！</div>
+        <div class="ep-note empty">感想をここに書く</div>
+      </div>
+    </div>
+    <div class="ep">
+      <div class="ep-no"><span>EP</span>16</div>
+      <div class="ep-body">
+        <div class="ep-title">サイバーブレーダーの悲劇</div>
+        <div class="ep-note empty">感想をここに書く</div>
+      </div>
+    </div>
+    <div class="ep">
+      <div class="ep-no"><span>EP</span>17</div>
+      <div class="ep-body">
+        <div class="ep-title">宿命のプレリュード</div>
+        <div class="ep-note empty">感想をここに書く</div>
+      </div>
+    </div>
+    <div class="ep">
+      <div class="ep-no"><span>EP</span>18</div>
+      <div class="ep-body">
+        <div class="ep-title">再会のケイン</div>
+        <div class="ep-note empty">感想をここに書く</div>
+      </div>
+    </div>
+    <div class="ep">
+      <div class="ep-no"><span>EP</span>19</div>
+      <div class="ep-body">
+        <div class="ep-title">それぞれの戦い</div>
+        <div class="ep-note empty">感想をここに書く</div>
+      </div>
+    </div>
+    <div class="ep">
+      <div class="ep-no"><span>EP</span>20</div>
+      <div class="ep-body">
+        <div class="ep-title">明日への決意</div>
+        <div class="ep-note empty">感想をここに書く</div>
+      </div>
+    </div>
+    <div class="ep">
+      <div class="ep-no"><span>EP</span>21</div>
+      <div class="ep-body">
+        <div class="ep-title">バトルタワーの陰謀</div>
+        <div class="ep-note empty">感想をここに書く</div>
+      </div>
+    </div>
+    <div class="ep">
+      <div class="ep-no"><span>EP</span>22</div>
+      <div class="ep-body">
+        <div class="ep-title">ドラシエルの危機</div>
+        <div class="ep-note empty">感想をここに書く</div>
+      </div>
+    </div>
+    <div class="ep">
+      <div class="ep-no"><span>EP</span>23</div>
+      <div class="ep-body">
+        <div class="ep-title">約束のバトルフィールド</div>
+        <div class="ep-note empty">感想をここに書く</div>
+      </div>
+    </div>
+    <div class="ep">
+      <div class="ep-no"><span>EP</span>24</div>
+      <div class="ep-body">
+        <div class="ep-title">霧の中の幻</div>
+        <div class="ep-note empty">感想をここに書く</div>
+      </div>
+    </div>
+    <div class="ep">
+      <div class="ep-no"><span>EP</span>25</div>
+      <div class="ep-body">
+        <div class="ep-title">電撃聖獣NO.4</div>
+        <div class="ep-note empty">感想をここに書く</div>
+      </div>
+    </div>
+    <div class="ep">
+      <div class="ep-no"><span>EP</span>26</div>
+      <div class="ep-body">
+        <div class="ep-title">戦慄のサイバー</div>
+        <div class="ep-note empty">感想をここに書く</div>
+      </div>
+    </div>
+    <div class="ep">
+      <div class="ep-no"><span>EP</span>27</div>
+      <div class="ep-body">
+        <div class="ep-title">暴走タワーの最期</div>
+        <div class="ep-note empty">感想をここに書く</div>
+      </div>
+    </div>
+    <div class="ep">
+      <div class="ep-no"><span>EP</span>28</div>
+      <div class="ep-body">
+        <div class="ep-title">ニューヨーク 謎の石版</div>
+        <div class="ep-note empty">感想をここに書く</div>
+      </div>
+    </div>
+    <div class="ep">
+      <div class="ep-no"><span>EP</span>29</div>
+      <div class="ep-body">
+        <div class="ep-title">マックス 友の叫び</div>
+        <div class="ep-note empty">感想をここに書く</div>
+      </div>
+    </div>
+    <div class="ep">
+      <div class="ep-no"><span>EP</span>30</div>
+      <div class="ep-body">
+        <div class="ep-title">よみがえる石版の力</div>
+        <div class="ep-note empty">感想をここに書く</div>
+      </div>
+    </div>
+    <div class="ep">
+      <div class="ep-no"><span>EP</span>31</div>
+      <div class="ep-body">
+        <div class="ep-title">石版聖獣襲撃！</div>
+        <div class="ep-note empty">感想をここに書く</div>
+      </div>
+    </div>
+    <div class="ep">
+      <div class="ep-no"><span>EP</span>32</div>
+      <div class="ep-body">
+        <div class="ep-title">忘れかけた魂</div>
+        <div class="ep-note empty">感想をここに書く</div>
+      </div>
+    </div>
+    <div class="ep">
+      <div class="ep-no"><span>EP</span>33</div>
+      <div class="ep-body">
+        <div class="ep-title">セント・シールズ</div>
+        <div class="ep-note empty">感想をここに書く</div>
+      </div>
+    </div>
+    <div class="ep">
+      <div class="ep-no"><span>EP</span>34</div>
+      <div class="ep-body">
+        <div class="ep-title">物陰からスパイダー</div>
+        <div class="ep-note empty">感想をここに書く</div>
+      </div>
+    </div>
+    <div class="ep">
+      <div class="ep-no"><span>EP</span>35</div>
+      <div class="ep-body">
+        <div class="ep-title">姿なき刺客</div>
+        <div class="ep-note empty">感想をここに書く</div>
+      </div>
+    </div>
+    <div class="ep">
+      <div class="ep-no"><span>EP</span>36</div>
+      <div class="ep-body">
+        <div class="ep-title">マックスとマリアム</div>
+        <div class="ep-note empty">感想をここに書く</div>
+      </div>
+    </div>
+    <div class="ep">
+      <div class="ep-no"><span>EP</span>37</div>
+      <div class="ep-body">
+        <div class="ep-title">戦場の遊園地</div>
+        <div class="ep-note empty">感想をここに書く</div>
+      </div>
+    </div>
+    <div class="ep">
+      <div class="ep-no"><span>EP</span>38</div>
+      <div class="ep-body">
+        <div class="ep-title">因縁のスパークバトル</div>
+        <div class="ep-note empty">感想をここに書く</div>
+      </div>
+    </div>
+    <div class="ep">
+      <div class="ep-no"><span>EP</span>39</div>
+      <div class="ep-body">
+        <div class="ep-title">絆とプライド</div>
+        <div class="ep-note empty">感想をここに書く</div>
+      </div>
+    </div>
+    <div class="ep">
+      <div class="ep-no"><span>EP</span>40</div>
+      <div class="ep-body">
+        <div class="ep-title">友情の証</div>
+        <div class="ep-note empty">感想をここに書く</div>
+      </div>
+    </div>
+    <div class="ep">
+      <div class="ep-no"><span>EP</span>41</div>
+      <div class="ep-body">
+        <div class="ep-title">突然のサヨナラ…</div>
+        <div class="ep-note empty">感想をここに書く</div>
+      </div>
+    </div>
+    <div class="ep">
+      <div class="ep-no"><span>EP</span>42</div>
+      <div class="ep-body">
+        <div class="ep-title">悪のパーツ狩り</div>
+        <div class="ep-note empty">感想をここに書く</div>
+      </div>
+    </div>
+    <div class="ep">
+      <div class="ep-no"><span>EP</span>43</div>
+      <div class="ep-body">
+        <div class="ep-title">カイのリベンジバトル</div>
+        <div class="ep-note empty">感想をここに書く</div>
+      </div>
+    </div>
+    <div class="ep">
+      <div class="ep-no"><span>EP</span>44</div>
+      <div class="ep-body">
+        <div class="ep-title">波乱の世界戦前夜</div>
+        <div class="ep-note empty">感想をここに書く</div>
+      </div>
+    </div>
+    <div class="ep">
+      <div class="ep-no"><span>EP</span>45</div>
+      <div class="ep-body">
+        <div class="ep-title">開幕！ゼオVSオズマ</div>
+        <div class="ep-note empty">感想をここに書く</div>
+      </div>
+    </div>
+    <div class="ep">
+      <div class="ep-no"><span>EP</span>46</div>
+      <div class="ep-body">
+        <div class="ep-title">黒と白の魔の手</div>
+        <div class="ep-note empty">感想をここに書く</div>
+      </div>
+    </div>
+    <div class="ep">
+      <div class="ep-no"><span>EP</span>47</div>
+      <div class="ep-body">
+        <div class="ep-title">解き放たれた悪意</div>
+        <div class="ep-note empty">感想をここに書く</div>
+      </div>
+    </div>
+    <div class="ep">
+      <div class="ep-no"><span>EP</span>48</div>
+      <div class="ep-body">
+        <div class="ep-title">激震のバトルノイズ</div>
+        <div class="ep-note empty">感想をここに書く</div>
+      </div>
+    </div>
+    <div class="ep">
+      <div class="ep-no"><span>EP</span>49</div>
+      <div class="ep-body">
+        <div class="ep-title">タカオVSカイ 友情の戦い</div>
+        <div class="ep-note empty">感想をここに書く</div>
+      </div>
+    </div>
+    <div class="ep">
+      <div class="ep-no"><span>EP</span>50</div>
+      <div class="ep-body">
+        <div class="ep-title">史上最大の決勝戦</div>
+        <div class="ep-note empty">感想をここに書く</div>
+      </div>
+    </div>
+    <div class="ep">
+      <div class="ep-no"><span>EP</span>51</div>
+      <div class="ep-body">
+        <div class="ep-title">宿命のラストバトル</div>
+        <div class="ep-note empty">感想をここに書く</div>
+      </div>
+    </div>
+
+  <a href="report1.html" class="back">← REPORTに戻る</a>
+</div>
+
+<footer>BEYLOG — 非公式ファンサイト</footer>
+
+</body>
+</html>
